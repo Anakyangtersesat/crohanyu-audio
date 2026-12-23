@@ -18,17 +18,17 @@
  {
   "id": "hsk3",
   "level": 3,
-  "bytes": 32725127,
-  "sha256": "fcdb29bca0f7e3510a65f292d0cb6a07443ca466523085f8ee935155ec85fa6c",
+  "bytes": 32757545,
+  "sha256": "1160bd1cd6f9ee06cf37734e32babe87e6b73fc9d7598a51159e87721a9d0dcb",
   "official": 1097,
-  "tts": 702
+  "tts": 706
  },
  {
   "id": "hsk4",
   "level": 4,
-  "bytes": 61394065,
-  "sha256": "3c902e554cdc983d79590539d2a7d1cf46642941d66386986a3dcbeecd411232",
+  "bytes": 61429180,
+  "sha256": "f1e5a93d363c470323c2be8bdd4718b9c6b190a2ad570a70a2acc0943f5c79c5",
   "official": 1465,
-  "tts": 1176
+  "tts": 1180
  }
 ]

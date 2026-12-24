@@ -30,5 +30,13 @@
   "sha256": "f1e5a93d363c470323c2be8bdd4718b9c6b190a2ad570a70a2acc0943f5c79c5",
   "official": 1465,
   "tts": 1180
+ },
+ {
+  "id": "hsk5",
+  "level": 5,
+  "bytes": 29173717,
+  "sha256": "6c6c05d9615f0f3e6f64140bd736564c1a11f75fbcf26ee52d824cda1771291d",
+  "official": 0,
+  "tts": 3134
  }
 ]

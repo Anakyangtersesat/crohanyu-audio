@@ -26,10 +26,10 @@
  {
   "id": "hsk4",
   "level": 4,
-  "bytes": 61429180,
-  "sha256": "f1e5a93d363c470323c2be8bdd4718b9c6b190a2ad570a70a2acc0943f5c79c5",
+  "bytes": 61455453,
+  "sha256": "63e2e87aa889ec2d35b73b5f171a9e7b0c22cf84060399b97d480454312e7b98",
   "official": 1465,
-  "tts": 1180
+  "tts": 1188
  },
  {
   "id": "hsk5",

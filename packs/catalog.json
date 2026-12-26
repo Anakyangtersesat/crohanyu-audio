@@ -18,10 +18,10 @@
  {
   "id": "hsk3",
   "level": 3,
-  "bytes": 32757545,
-  "sha256": "1160bd1cd6f9ee06cf37734e32babe87e6b73fc9d7598a51159e87721a9d0dcb",
+  "bytes": 32759980,
+  "sha256": "b48823660d7124d294f1dbbad20a7fe5ea714ac319b92e15469a78649688469c",
   "official": 1097,
-  "tts": 706
+  "tts": 707
  },
  {
   "id": "hsk4",
@@ -34,17 +34,17 @@
  {
   "id": "hsk5",
   "level": 5,
-  "bytes": 88760077,
-  "sha256": "d0fbf3cdf13b4c7b89bb642f529517fa3a5a008d547010aeefe95c1f537c484a",
+  "bytes": 88763043,
+  "sha256": "6327999161e666ddfa14bea2757164fdcda3e385dbf3910145e99b1df0682110",
   "official": 2147,
-  "tts": 1499
+  "tts": 1500
  },
  {
   "id": "hsk6",
   "level": 6,
-  "bytes": 95919141,
-  "sha256": "7150a11daef86c97792395971dac48443aac97ec370c00eaa301dec96bc01499",
-  "official": 3146,
-  "tts": 1682
+  "bytes": 95974080,
+  "sha256": "fddc996740610d0f21e0e899f30b219bac39c0047c8b15aabe02778b230b5616",
+  "official": 3147,
+  "tts": 1684
  }
 ]

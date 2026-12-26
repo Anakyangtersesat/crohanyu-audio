@@ -34,17 +34,17 @@
  {
   "id": "hsk5",
   "level": 5,
-  "bytes": 88677552,
-  "sha256": "1104c4871c2af9374becadeba44e35cd81fd4d4463b070309054f0e26c1e4123",
+  "bytes": 88760077,
+  "sha256": "d0fbf3cdf13b4c7b89bb642f529517fa3a5a008d547010aeefe95c1f537c484a",
   "official": 2147,
-  "tts": 1491
+  "tts": 1499
  },
  {
   "id": "hsk6",
   "level": 6,
-  "bytes": 95847477,
-  "sha256": "e9b36c51965fe374be72e00ff2b35e27f795713f45a24db0c5474d615e3ea6a0",
+  "bytes": 95919141,
+  "sha256": "7150a11daef86c97792395971dac48443aac97ec370c00eaa301dec96bc01499",
   "official": 3146,
-  "tts": 1674
+  "tts": 1682
  }
 ]
